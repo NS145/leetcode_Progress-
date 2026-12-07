@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/NS145/leetcode_Progress-/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/NS145/leetcode_Progress-/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/NS145/leetcode_Progress-/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/NS145/leetcode_Progress-/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/NS145/leetcode_Progress-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/NS145/leetcode_Progress-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/NS145/leetcode_Progress-/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/NS145/leetcode_Progress-/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/NS145/leetcode_Progress-/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0212-word-search-ii) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/NS145/leetcode_Progress-/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/NS145/leetcode_Progress-/tree/master/0101-symmetric-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NS145/leetcode_Progress-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0130-surrounded-regions](https://github.com/NS145/leetcode_Progress-/tree/master/0130-surrounded-regions) |
@@ -148,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/NS145/leetcode_Progress-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0071-simplify-path](https://github.com/NS145/leetcode_Progress-/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/NS145/leetcode_Progress-/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/NS145/leetcode_Progress-/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/NS145/leetcode_Progress-/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/NS145/leetcode_Progress-/tree/master/0127-word-ladder) |
 | [0208-implement-trie-prefix-tree](https://github.com/NS145/leetcode_Progress-/tree/master/0208-implement-trie-prefix-tree) |
@@ -320,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/NS145/leetcode_Progress-/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/NS145/leetcode_Progress-/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/NS145/leetcode_Progress-/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/NS145/leetcode_Progress-/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0090-subsets-ii) |
 | [0212-word-search-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/NS145/leetcode_Progress-/tree/master/0216-combination-sum-iii) |
