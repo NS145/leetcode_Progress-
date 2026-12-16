@@ -15,13 +15,12 @@
  */
 class Solution {
     public boolean isSymmetric(TreeNode root) {
-        return mirror(root.left, root.right);
+        return isMirror(root.right, root.left);
     }
-    public boolean mirror(TreeNode node1, TreeNode node2){
-        if(node1 == node2) return true;
+    private boolean isMirror(TreeNode leftSide, TreeNode rightSide){
+        if(leftSide == rightSide) return true;
+        if(leftSide == null || rightSide == null) return false;
 
-        if(node1==null || node2==null) return false;
-
-        return node1.val == node2.val && mirror(node1.left, node2.right) && mirror(node1.right, node2.left);
+        return leftSide.val == rightSide.val && isMirror(leftSide.left, rightSide.right) && isMirror(leftSide.right, rightSide.left);
     }
 }
