@@ -13,29 +13,27 @@
  *     }
  * }
  */
-
 class Solution {
-    int index = 0; // tracks position in preorder
-
+    Map<Integer, Integer> map = new HashMap<>();
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        for (int i = 0; i < inorder.length; i++) {
-            map.put(inorder[i], i); // map inorder value to its index
+        for(int i=0; i<inorder.length; i++){
+            map.put(inorder[i], i);
         }
-        return helper(preorder, 0, inorder.length - 1, map);
+        int left = 0;
+        int right = inorder.length-1;
+        int currRoot = 0;
+        return treeHelper(preorder, currRoot, left, right);
     }
+    private TreeNode treeHelper(int[] preorder, int currRoot, int left, int right){
+        TreeNode root = new TreeNode(preorder[currRoot]);
+        int mid = map.get(preorder[currRoot]);
 
-    private TreeNode helper(int[] preorder, int start, int end, HashMap<Integer, Integer> map) {
-        if (start > end) return null;
-
-        int rootVal = preorder[index++];
-        TreeNode node = new TreeNode(rootVal);
-
-        int inorderIndex = map.get(rootVal);
-
-        node.left = helper(preorder, start, inorderIndex - 1, map);
-        node.right = helper(preorder, inorderIndex + 1, end, map);
-
-        return node;
+        if(mid > left){
+            root.left = treeHelper(preorder, currRoot+1,left, mid-1);
+        }
+        if(mid < right){
+            root.right = treeHelper(preorder, currRoot + mid - left + 1, mid+1, right);
+        }
+        return root;
     }
 }
