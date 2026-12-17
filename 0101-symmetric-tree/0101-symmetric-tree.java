@@ -18,7 +18,7 @@ class Solution {
         return isMirror(root.right, root.left);
     }
     private boolean isMirror(TreeNode leftSide, TreeNode rightSide){
-        if(leftSide == rightSide) return true;
+        if(leftSide == null && rightSide == null) return true;
         if(leftSide == null || rightSide == null) return false;
 
         return leftSide.val == rightSide.val && isMirror(leftSide.left, rightSide.right) && isMirror(leftSide.right, rightSide.left);
