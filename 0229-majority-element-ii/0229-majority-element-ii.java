@@ -1,36 +1,38 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
-    int n = nums.length;
-    int ele1 = -1;
-    int ele2 = -1;
-    int cnt1 = 0;
-    int cnt2 = 0;
-    for(int check : nums){
-        if(ele1 == check) cnt1++;
-        else if(ele2 == check) cnt2++;
-        else if(cnt1 == 0){
-            ele1 = check;
-            cnt1++;
+        int n = nums.length;
+        int num1 = -1;
+        int num2= -1;
+        int count1 = 0;
+        int count2 = 0;
+
+        for(int i=0; i<n; i++){
+            if(count1 == 0 && num2 != nums[i]){
+                count1 = 1;
+                num1 = nums[i];
+            }
+            else if(count2 == 0 && num1 != nums[i]){
+                count2 = 1;
+                num2 = nums[i];
+            }
+            else if(nums[i] == num1) count1++;
+            else if(nums[i] == num2) count2++;
+            else{
+                count1--;
+                count2--;
+            }
         }
-        else if(cnt2 == 0){
-            ele2 = check;
-            cnt2++;
-        }
-        else{
-            cnt1--;
-            cnt2--;
-        }
-    }
-    ArrayList<Integer> result = new ArrayList<>();
-    cnt1 = 0;
-    cnt2 = 0;
-    for(int ele : nums){
-        if(ele1 == ele) cnt1++;
-        else if(ele2 == ele) cnt2++;
-    }
-    if(cnt1 > n/3) result.add(ele1);
-    if(cnt2 > n/3) result.add(ele2);
-    java.util.Collections.sort(result);
-    return result;
+        List<Integer> res = new ArrayList<>();
+        count1 = 0;
+        count2 = 0;
+        for(int i=0; i<n; i++){
+            if(num1 == nums[i]) count1++;
+            if(num2 == nums[i]) count2++;
+        } 
+        int min = n/3;
+        if(count1 > min) res.add(num1);
+        if(count2 > min && num2 != num1) res.add(num2);
+     
+        return res;
     }
 }
