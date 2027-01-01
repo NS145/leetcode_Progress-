@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/NS145/leetcode_Progress-/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/NS145/leetcode_Progress-/tree/master/0046-permutations) |
+| [0053-maximum-subarray](https://github.com/NS145/leetcode_Progress-/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/NS145/leetcode_Progress-/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/NS145/leetcode_Progress-/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/NS145/leetcode_Progress-/tree/master/0079-word-search) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/NS145/leetcode_Progress-/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/NS145/leetcode_Progress-/tree/master/0053-maximum-subarray) |
 | [0091-decode-ways](https://github.com/NS145/leetcode_Progress-/tree/master/0091-decode-ways) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/NS145/leetcode_Progress-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/NS145/leetcode_Progress-/tree/master/0152-maximum-product-subarray) |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/NS145/leetcode_Progress-/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/NS145/leetcode_Progress-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0427-construct-quad-tree](https://github.com/NS145/leetcode_Progress-/tree/master/0427-construct-quad-tree) |
 | [0973-k-closest-points-to-origin](https://github.com/NS145/leetcode_Progress-/tree/master/0973-k-closest-points-to-origin) |
