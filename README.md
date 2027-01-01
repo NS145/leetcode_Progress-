@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/NS145/leetcode_Progress-/tree/master/0216-combination-sum-iii) |
+| [0229-majority-element-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0229-majority-element-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/NS145/leetcode_Progress-/tree/master/0304-range-sum-query-2d-immutable) |
 | [0399-evaluate-division](https://github.com/NS145/leetcode_Progress-/tree/master/0399-evaluate-division) |
 | [0410-split-array-largest-sum](https://github.com/NS145/leetcode_Progress-/tree/master/0410-split-array-largest-sum) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/NS145/leetcode_Progress-/tree/master/0133-clone-graph) |
 | [0160-intersection-of-two-linked-lists](https://github.com/NS145/leetcode_Progress-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0208-implement-trie-prefix-tree](https://github.com/NS145/leetcode_Progress-/tree/master/0208-implement-trie-prefix-tree) |
+| [0229-majority-element-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0229-majority-element-ii) |
 | [0355-design-twitter](https://github.com/NS145/leetcode_Progress-/tree/master/0355-design-twitter) |
 | [0460-lfu-cache](https://github.com/NS145/leetcode_Progress-/tree/master/0460-lfu-cache) |
 | [0560-subarray-sum-equals-k](https://github.com/NS145/leetcode_Progress-/tree/master/0560-subarray-sum-equals-k) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/NS145/leetcode_Progress-/tree/master/0018-4sum) |
+| [0229-majority-element-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0229-majority-element-ii) |
 | [0621-task-scheduler](https://github.com/NS145/leetcode_Progress-/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/NS145/leetcode_Progress-/tree/master/0658-find-k-closest-elements) |
 | [0881-boats-to-save-people](https://github.com/NS145/leetcode_Progress-/tree/master/0881-boats-to-save-people) |
@@ -356,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0229-majority-element-ii) |
 | [0621-task-scheduler](https://github.com/NS145/leetcode_Progress-/tree/master/0621-task-scheduler) |
 ## Memoization
 |  |
@@ -421,4 +425,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/NS145/leetcode_Progress-/tree/master/0127-word-ladder) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/NS145/leetcode_Progress-/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
