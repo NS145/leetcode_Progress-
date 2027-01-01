@@ -1,22 +1,18 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        int maxm = nums[0];
-        int minm = nums[0];
+        int n = nums.length;
+        int leftProd = 1;
+        int rightProd = 1;
         int result = nums[0];
 
-        for(int i=1; i<nums.length; i++){
-            int curr = nums[i];
+        for(int i=0; i<n; i++){
+            leftProd = leftProd == 0 ? 1 : leftProd;
+            rightProd = rightProd == 0 ? 1 : rightProd;
 
-            if(curr < 0){
-                int temp = maxm;
-                maxm = minm;
-                minm = temp;
-            }
+            leftProd *= nums[i];
+            rightProd *= nums[n - i - 1];
 
-            maxm = Math.max(curr, maxm * curr);
-            minm = Math.min(curr, minm * curr);
-
-            result = Math.max(result, maxm);
+            result = Math.max(result, Math.max(rightProd, leftProd));
         }
         return result;
     }
